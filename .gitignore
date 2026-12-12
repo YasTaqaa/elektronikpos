@@ -1,0 +1,45 @@
+# Dependencies (berlaku untuk root, backend/, dan frontend/)
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing & Playwright reports
+coverage/
+test-results/
+playwright-report/
+
+# Build & Production Outputs (Next.js & Backend TypeScript)
+.next/
+out/
+build/
+dist/
+
+# Environment Variables (blokir semua .env kecuali contoh)
+.env
+.env*
+!.env.example
+
+# PWA Generated Files
+public/sw.js
+public/sw.js.map
+public/workbox-*.js
+public/workbox-*.js.map
+
+# TypeScript & Vercel
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# Logs & OS
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.pem
+.DS_Store
+Thumbs.db
